@@ -1,0 +1,4 @@
+80 - HTTP (Web Traffic)
+443 - HTTPS (Secure Web)
+22 - SSH (Remote Login)
+21 - FTP (File Transfer)
