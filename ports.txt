@@ -2,3 +2,5 @@
 443 - HTTPS (Secure Web)
 22 - SSH (Remote Login)
 21 - FTP (File Transfer)
+25 - SMTP (Email Sending)
+53 - DNS (Domain Name Service)
